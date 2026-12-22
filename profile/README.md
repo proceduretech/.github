@@ -30,14 +30,9 @@ Senior engineers plus a delivery lead, in your repo within 5 days. One pod takes
 
 <a href="https://procedure.tech/about-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/stats.png" alt="98% client retention, with partnerships that average 3+ years. 100+ products shipped. 40+ AI systems running in production. Delivering since 2017, with offices in San Francisco, Mumbai and Melbourne." width="100%"></a>
 
-#### How a pod ships
+<img src="/profile/pod-flow.png" alt="How a pod ships. Week 1, Embed: senior engineers and a delivery lead join your standups, repo and Slack. Weeks 2–4, Ship: the first production increment lands in weeks. Ongoing, Measure and scale: we track latency, cost, adoption and revenue, then harden and scale." width="100%">
 
-```mermaid
-flowchart LR
-  A["<b>Week 1 · Embed</b><br/>Standups, repo, Slack"] --> B["<b>Weeks 2–4 · Ship</b><br/>First production increment"] --> C["<b>Ongoing · Measure & scale</b><br/>Latency, cost, adoption"]
-  classDef pod fill:#0A6C62,stroke:#06342E,color:#FCFBF9
-  class A,B,C pod
-```
+<p align="center"><a href="https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/btn-book-call.png" alt="Book a 30-minute call" height="48"></a></p>
 
 #### Proven results
 
@@ -66,7 +61,7 @@ flowchart LR
 
 </details>
 
-**[Book a 30-minute call →](https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile)**
+<p align="center"><a href="https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/btn-book-call.png" alt="Book a 30-minute call" height="48"></a></p>
 
 </details>
 

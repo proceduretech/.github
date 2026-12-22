@@ -35,9 +35,9 @@ jobs:
                   pass
               url = f"{link}?utm_source=github&utm_medium=org_profile"
               e = html.escape
-              thumb = f'<a href="{url}"><img src="{e(img)}" width="230" alt="{e(title)}"></a>' if img else ""
+              thumb = f'<a href="{url}"><img src="{e(img)}" width="100%" alt="{e(title)}"></a>' if img else ""
               rows.append(
-                  f'  <tr>\n    <td width="240">{thumb}</td>\n'
+                  f'  <tr>\n    <td width="34%">{thumb}</td>\n'
                   f'    <td><a href="{url}"><b>{e(title)}</b></a><br><sub>{e(date)} · {e(cat)}</sub><br><br>{e(desc)}</td>\n  </tr>'
               )
           block = "<!-- BLOG-POST-LIST:START -->\n<table>\n" + "\n".join(rows) + "\n</table>\n\n<a href=\"https://procedure.tech/blogs/?utm_source=github&utm_medium=org_profile\">All posts →</a>\n<!-- BLOG-POST-LIST:END -->"

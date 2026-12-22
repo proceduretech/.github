@@ -32,8 +32,6 @@ Senior engineers plus a delivery lead, in your repo within 5 days. One pod takes
 
 <img src="/profile/pod-flow.png" alt="How a pod ships. Week 1, Embed: senior engineers and a delivery lead join your standups, repo and Slack. Weeks 2–4, Ship: the first production increment lands in weeks. Ongoing, Measure and scale: we track latency, cost, adoption and revenue, then harden and scale." width="100%">
 
-<p align="center"><a href="https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/btn-book-call.png" alt="Book a 30-minute call" height="48"></a></p>
-
 #### Proven results
 
 <table>
@@ -60,8 +58,6 @@ Senior engineers plus a delivery lead, in your repo within 5 days. One pod takes
 - [Designing Mission-Critical Communication Software from Scratch](https://procedure.tech/work/mission-critical-communication-software-designed-and-launched-over-6-months-faster/?utm_source=github&utm_medium=org_profile): **100%** mission-critical uptime
 
 </details>
-
-<p align="center"><a href="https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/btn-book-call.png" alt="Book a 30-minute call" height="48"></a></p>
 
 </details>
 

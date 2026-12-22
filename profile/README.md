@@ -38,15 +38,15 @@ Senior engineers plus a delivery lead, in your repo within 5 days. One pod takes
 
 <table>
   <tr>
-    <td width="240"><a href="https://procedure.tech/work/speeding-up-ci-react-monorepo-edtech/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-ci.webp" width="230" alt="Speeding up CI for an EdTech React monorepo"></a></td>
+    <td width="34%"><a href="https://procedure.tech/work/speeding-up-ci-react-monorepo-edtech/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-ci.webp" width="100%" alt="Speeding up CI for an EdTech React monorepo"></a></td>
     <td><code>EdTech</code><br><a href="https://procedure.tech/work/speeding-up-ci-react-monorepo-edtech/?utm_source=github&utm_medium=org_profile"><b>From 30 Minutes to 10: Speeding Up CI for an EdTech Team's React Monorepo</b></a><br><br><b>73%</b> lower projected CI cost</td>
   </tr>
   <tr>
-    <td width="240"><a href="https://procedure.tech/work/observability-platform-apm-fantasy-sports/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-fantasy.webp" width="230" alt="Onboarding a cricket fantasy platform"></a></td>
+    <td width="34%"><a href="https://procedure.tech/work/observability-platform-apm-fantasy-sports/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-fantasy.webp" width="100%" alt="Onboarding a cricket fantasy platform"></a></td>
     <td><code>SaaS & Technology</code><br><a href="https://procedure.tech/work/observability-platform-apm-fantasy-sports/?utm_source=github&utm_medium=org_profile"><b>Onboarding a Cricket Fantasy Platform Through 980M-Point Match-Day Peaks</b></a><br><br><b>980M</b> data points per minute, 99.9% SLA</td>
   </tr>
   <tr>
-    <td width="240"><a href="https://procedure.tech/work/school-scheduling-transformation/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-school.webp" width="230" alt="School scheduling across 30+ districts"></a></td>
+    <td width="34%"><a href="https://procedure.tech/work/school-scheduling-transformation/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-school.webp" width="100%" alt="School scheduling across 30+ districts"></a></td>
     <td><code>EdTech</code><br><a href="https://procedure.tech/work/school-scheduling-transformation/?utm_source=github&utm_medium=org_profile"><b>The Architecture Shift That Took School Scheduling to 30+ Districts Seamlessly</b></a><br><br><b>30+</b> school districts, 50% less code</td>
   </tr>
 </table>
@@ -114,15 +114,15 @@ We have built this company with love and care, keeping the long game in mind. Ou
 <!-- BLOG-POST-LIST:START -->
 <table>
   <tr>
-    <td width="240"><a href="https://procedure.tech/blogs/mobile-app-backward-compatibility?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/mobile-app-backward-compatibility/opengraph-image.png?1f82ab06ba8d46fe" width="230" alt="Production Mobile Apps Are Distributed Systems Too: What Changes After You Ship"></a></td>
+    <td width="34%"><a href="https://procedure.tech/blogs/mobile-app-backward-compatibility?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/mobile-app-backward-compatibility/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="Production Mobile Apps Are Distributed Systems Too: What Changes After You Ship"></a></td>
     <td><a href="https://procedure.tech/blogs/mobile-app-backward-compatibility?utm_source=github&utm_medium=org_profile"><b>Production Mobile Apps Are Distributed Systems Too: What Changes After You Ship</b></a><br><sub>17 Dec 2026 · Mobile Engineering</sub><br><br>Your backend serves app versions users never updated. How to design APIs, OTA updates, force-update policy and idempotent writes for production mobile apps.</td>
   </tr>
   <tr>
-    <td width="240"><a href="https://procedure.tech/blogs/flutter-app-development-companies?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/flutter-app-development-companies/opengraph-image.png?1f82ab06ba8d46fe" width="230" alt="Top 9 Flutter App Development Companies in 2027"></a></td>
+    <td width="34%"><a href="https://procedure.tech/blogs/flutter-app-development-companies?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/flutter-app-development-companies/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="Top 9 Flutter App Development Companies in 2027"></a></td>
     <td><a href="https://procedure.tech/blogs/flutter-app-development-companies?utm_source=github&utm_medium=org_profile"><b>Top 9 Flutter App Development Companies in 2027</b></a><br><sub>11 Dec 2026 · Mobile Engineering</sub><br><br>Compare 9 Flutter app development companies by Clutch rating, team size, location and engagement model, plus costs and how to choose the right partner.</td>
   </tr>
   <tr>
-    <td width="240"><a href="https://procedure.tech/blogs/ai-agent-architecture?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/ai-agent-architecture/opengraph-image.png?1f82ab06ba8d46fe" width="230" alt="AI Agent Architecture: How We Built an Agent That Plans Before It Writes"></a></td>
+    <td width="34%"><a href="https://procedure.tech/blogs/ai-agent-architecture?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/ai-agent-architecture/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="AI Agent Architecture: How We Built an Agent That Plans Before It Writes"></a></td>
     <td><a href="https://procedure.tech/blogs/ai-agent-architecture?utm_source=github&utm_medium=org_profile"><b>AI Agent Architecture: How We Built an Agent That Plans Before It Writes</b></a><br><sub>10 Dec 2026 · AI Engineering</sub><br><br>The architecture behind a production AI agent: Pydantic AI for the agent, Bedrock for the model, a plan step before any write, and Langfuse traces showing what a run costs.</td>
   </tr>
 </table>

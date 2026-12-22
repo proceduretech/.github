@@ -1,32 +1,158 @@
-## Welcome to our playbook
+<a href="https://procedure.tech/?utm_source=github&utm_medium=org_profile">
+  <img src="/profile/hero-dark.svg" alt="An AI engineering pod that ships in week one. Procedure, building with AI since 2017, from San Francisco, Mumbai and Melbourne." width="100%">
+</a>
 
-It gives me immense pleasure to give you a tour of our company. We have built this company with love and care keeping the long game in mind. Our ethos and decision also reflect this approach.
+<p align="center">
+  <img alt="Building since 2017" src="https://img.shields.io/badge/building_since-2017-0A6C62?style=flat-square&labelColor=0D0F12">
+  <img alt="98% client retention" src="https://img.shields.io/badge/client_retention-98%25-0A6C62?style=flat-square&labelColor=0D0F12">
+  <img alt="Partnerships average 3+ years" src="https://img.shields.io/badge/avg_partnership-3%2B_years-0A6C62?style=flat-square&labelColor=0D0F12">
+  <img alt="100+ products shipped" src="https://img.shields.io/badge/products_shipped-100%2B-0A6C62?style=flat-square&labelColor=0D0F12">
+  <img alt="40+ AI systems in production" src="https://img.shields.io/badge/AI_systems_in_production-40%2B-0A6C62?style=flat-square&labelColor=0D0F12">
+</p>
 
-Our team is a mixed bag. Of the smart and the hard-workers. Of the organised and slightly chaotic. Of the early risers and the burners of the midnight oil. We appreciate diversity and truly like having differing perspectives in the room.
+<p align="center">
+  <a href="https://procedure.tech/?utm_source=github&utm_medium=org_profile"><b>procedure.tech</b></a> ·
+  <a href="https://procedure.tech/work/?utm_source=github&utm_medium=org_profile">Case studies</a> ·
+  <a href="https://procedure.tech/blogs/?utm_source=github&utm_medium=org_profile">Blog</a> ·
+  <a href="https://procedure.tech/events/?utm_source=github&utm_medium=org_profile">Mumbai Meets AI</a> ·
+  <a href="https://procedure.tech/careers/?utm_source=github&utm_medium=org_profile">Careers</a>
+</p>
 
-We pride ourselves on being early adopters of the latest tools, libraries and frameworks while delivering business value all the time. People who work with us fall in love with their craft. We have changed the definition of "work" for them.
+## Which one are you?
 
-**Here are some of our beliefs around work**
+<details open>
+<summary><b>I'm building something with AI</b></summary>
+<br>
 
-1. **Work is only 1 part of your life** and not your entire life. We treat it as such.
-2. **Weekends are sacred** and not to be messed around with. You won't be asked to work on one.
-3. **Commuting is a waste of time**. Working from home saves you additional time. Go crazy with it.
-4. **Side gigs are welcome**. We believe there are multiple avenues to learn and grow. Why restrict it to only work?
-5. **Asynchronous by-default**. Synchronous communication is expensive, so we default to writing docs and literature to enable async communication.
-6. **Good things come in pairs.** Errors get halved. Productivity, ideas and fun get doubled. Learning gets accelerated exponentially.
-7. **Learning from mistakes.** If you are not making mistakes and learning from them, you are not growing.
+Senior engineers plus a delivery lead, in your repo within 5 days. One pod takes your AI product from architecture to production, with no handoffs.
 
-Apart from work, we continually invest in growing you as a professional and a human.
+**AI Engineering** (LLM apps, AI agents, RAG, fine-tuning, MLOps) · **Product Engineering** · **Experience Design** · **Cloud & DevOps** · **Web & Mobile**
 
-- **Extensive Boot Camp** - get to learn, regardless of your experience, about Data Structure and Algorithms, LLD, HLD, DevOps, frontend, backend and/or test engineering.
-- **Book club** - broaden your horizons by picking up a book every month and have fun doing so
-- **P1, The Half Yearly Tech Conference** - here's where we explore futuristic themes to keep you informed about what's happening in the tech space outside our office.
-- **Internal Projects** - where your craft, experiment and learning takes precedence over deadlines. Also, try out new technologies and domains.
+<a href="https://procedure.tech/about-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/stats.png" alt="98% client retention, with partnerships that average 3+ years. 100+ products shipped. 40+ AI systems running in production. Delivering since 2017, with offices in San Francisco, Mumbai and Melbourne." width="100%"></a>
 
-**Growth requires mentorship**
+#### How a pod ships
 
-We believe choosing a mentor is more important than choosing a company. My co-founder, [Braj](https://www.linkedin.com/in/brajkishorb/), and I have more than a decade of experience in our respective fields. I will be mentoring you to become a better engineer and a coder. Braj will help you with domain expertise, product thinking and problem-solving. Ask us how it has helped our ex-employees in their careers when you chat with us.
+```mermaid
+flowchart LR
+  A["<b>Week 1 · Embed</b><br/>Standups, repo, Slack"] --> B["<b>Weeks 2–4 · Ship</b><br/>First production increment"] --> C["<b>Ongoing · Measure & scale</b><br/>Latency, cost, adoption"]
+  classDef pod fill:#0A6C62,stroke:#06342E,color:#FCFBF9
+  class A,B,C pod
+```
 
-**What's it like here**
+#### Proven results
 
-We love debating over languages and frameworks and want someone who can bring their opinions to these discussions. We love reading/sharing articles, podcasts, tech essays. If you are someone who loves tea or coffee, Marvel or DC, Peterson or Zizek, or even something eclectic, you will feel right at home. Continuous improvement is at the heart of everything we do at work & outside.
+<table>
+  <tr>
+    <td width="240"><a href="https://procedure.tech/work/speeding-up-ci-react-monorepo-edtech/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-ci.webp" width="230" alt="Speeding up CI for an EdTech React monorepo"></a></td>
+    <td><code>EdTech</code><br><a href="https://procedure.tech/work/speeding-up-ci-react-monorepo-edtech/?utm_source=github&utm_medium=org_profile"><b>From 30 Minutes to 10: Speeding Up CI for an EdTech Team's React Monorepo</b></a><br><br><b>73%</b> lower projected CI cost</td>
+  </tr>
+  <tr>
+    <td width="240"><a href="https://procedure.tech/work/observability-platform-apm-fantasy-sports/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-fantasy.webp" width="230" alt="Onboarding a cricket fantasy platform"></a></td>
+    <td><code>SaaS & Technology</code><br><a href="https://procedure.tech/work/observability-platform-apm-fantasy-sports/?utm_source=github&utm_medium=org_profile"><b>Onboarding a Cricket Fantasy Platform Through 980M-Point Match-Day Peaks</b></a><br><br><b>980M</b> data points per minute, 99.9% SLA</td>
+  </tr>
+  <tr>
+    <td width="240"><a href="https://procedure.tech/work/school-scheduling-transformation/?utm_source=github&utm_medium=org_profile"><img src="/profile/cs-school.webp" width="230" alt="School scheduling across 30+ districts"></a></td>
+    <td><code>EdTech</code><br><a href="https://procedure.tech/work/school-scheduling-transformation/?utm_source=github&utm_medium=org_profile"><b>The Architecture Shift That Took School Scheduling to 30+ Districts Seamlessly</b></a><br><br><b>30+</b> school districts, 50% less code</td>
+  </tr>
+</table>
+
+<details>
+<summary>More case studies (3)</summary>
+<br>
+
+- [Shipping an APM Pipeline in 10–15 Days Before a Major eCommerce Sale](https://procedure.tech/work/observability-platform-apm-ecommerce-sale/?utm_source=github&utm_medium=org_profile): **300M–400M** telemetry points per minute
+- [Scaling Observability Platform with 42M Data Points per Minute During Live Sports](https://procedure.tech/work/scaling-observability-platform-live-sports/?utm_source=github&utm_medium=org_profile): **42M** data points per minute, 99.9% SLA
+- [Designing Mission-Critical Communication Software from Scratch](https://procedure.tech/work/mission-critical-communication-software-designed-and-launched-over-6-months-faster/?utm_source=github&utm_medium=org_profile): **100%** mission-critical uptime
+
+</details>
+
+**[Book a 30-minute call →](https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile)**
+
+</details>
+
+<details>
+<summary><b>I want to work here: read our playbook</b></summary>
+<br>
+
+We have built this company with love and care, keeping the long game in mind. Our team is a mixed bag: the smart and the hard-workers, the organised and the slightly chaotic, the early risers and the burners of the midnight oil. People who work with us fall in love with their craft.
+
+<img src="/profile/beliefs.png" alt="Our beliefs about work: 1. Work is only 1 part of your life. 2. Weekends are sacred. 3. Commuting is a waste of time. 4. Side gigs are welcome. 5. Asynchronous by default. 6. Good things come in pairs. 7. Learning from mistakes." width="100%">
+
+**Apart from work, we invest in growing you as a professional and a human.**
+
+- **Boot Camp:** learn, regardless of your experience, about DSA, LLD, HLD, DevOps, frontend, backend and/or test engineering.
+- **Book club:** pick up a book every month and have fun doing so.
+- **P1, our half-yearly tech conference:** where we explore futuristic themes from the tech world outside our office.
+- **Internal projects:** your craft, experiments and learning take precedence over deadlines.
+- **#Go_Pros:** speak at meetups, contribute to open source, host Mumbai Meets AI and share production learnings openly.
+
+<img src="/profile/mentors.png" alt="Choosing a mentor is more important than choosing a company. Ulhas mentors on engineering and code; Braj on domain, product thinking and problem-solving." width="100%">
+
+<img src="/profile/this-or-that.png" alt="What it's like here: tea or coffee, Marvel or DC, Peterson or Zizek. Whichever side you're on, you'll feel right at home." width="100%">
+
+**[See open roles →](https://procedure.tech/careers/?utm_source=github&utm_medium=org_profile)**
+
+</details>
+
+## Mumbai Meets AI
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://www.youtube.com/watch?v=UlQp0lKAE8s"><img src="/profile/mmai-talk.jpg" alt="Watch: How to run an (AI Native) Org, Brajkishor Baheti at Mumbai Meets AI 5" width="100%"></a>
+      <p align="center"><i>Click to watch Braj's talk from MMAI 5</i></p>
+    </td>
+    <td width="50%">
+      We host <b>Mumbai Meets AI</b>, free quarterly AI meetups in Mumbai for engineers, founders and builders. <b>470+ registrations across 5 editions so far.</b>
+      <ul>
+        <li><a href="https://procedure.tech/events/?utm_source=github&utm_medium=org_profile">Next edition</a></li>
+        <li><a href="https://www.meetup.com/mumbai-meets-ai/">Join the Meetup group</a></li>
+        <li><a href="https://www.youtube.com/@MumbaiMeetsAI">Watch past talks on YouTube</a></li>
+        <li><a href="https://procedure.tech/events/?utm_source=github&utm_medium=org_profile">Pitch a talk, sponsor or host</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+<table>
+  <tr>
+    <td width="240"><a href="https://procedure.tech/blogs/mobile-app-backward-compatibility?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/mobile-app-backward-compatibility/opengraph-image.png?1f82ab06ba8d46fe" width="230" alt="Production Mobile Apps Are Distributed Systems Too: What Changes After You Ship"></a></td>
+    <td><a href="https://procedure.tech/blogs/mobile-app-backward-compatibility?utm_source=github&utm_medium=org_profile"><b>Production Mobile Apps Are Distributed Systems Too: What Changes After You Ship</b></a><br><sub>17 Dec 2026 · Mobile Engineering</sub><br><br>Your backend serves app versions users never updated. How to design APIs, OTA updates, force-update policy and idempotent writes for production mobile apps.</td>
+  </tr>
+  <tr>
+    <td width="240"><a href="https://procedure.tech/blogs/flutter-app-development-companies?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/flutter-app-development-companies/opengraph-image.png?1f82ab06ba8d46fe" width="230" alt="Top 9 Flutter App Development Companies in 2027"></a></td>
+    <td><a href="https://procedure.tech/blogs/flutter-app-development-companies?utm_source=github&utm_medium=org_profile"><b>Top 9 Flutter App Development Companies in 2027</b></a><br><sub>11 Dec 2026 · Mobile Engineering</sub><br><br>Compare 9 Flutter app development companies by Clutch rating, team size, location and engagement model, plus costs and how to choose the right partner.</td>
+  </tr>
+  <tr>
+    <td width="240"><a href="https://procedure.tech/blogs/ai-agent-architecture?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/ai-agent-architecture/opengraph-image.png?1f82ab06ba8d46fe" width="230" alt="AI Agent Architecture: How We Built an Agent That Plans Before It Writes"></a></td>
+    <td><a href="https://procedure.tech/blogs/ai-agent-architecture?utm_source=github&utm_medium=org_profile"><b>AI Agent Architecture: How We Built an Agent That Plans Before It Writes</b></a><br><sub>10 Dec 2026 · AI Engineering</sub><br><br>The architecture behind a production AI agent: Pydantic AI for the agent, Bedrock for the model, a plan step before any write, and Langfuse traces showing what a run costs.</td>
+  </tr>
+</table>
+
+<a href="https://procedure.tech/blogs/?utm_source=github&utm_medium=org_profile">All posts →</a>
+<!-- BLOG-POST-LIST:END -->
+
+## Where we are
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "title": "San Francisco" }, "geometry": { "type": "Point", "coordinates": [-122.4194, 37.7749] } },
+    { "type": "Feature", "properties": { "title": "Mumbai" }, "geometry": { "type": "Point", "coordinates": [72.8777, 19.0760] } },
+    { "type": "Feature", "properties": { "title": "Melbourne" }, "geometry": { "type": "Point", "coordinates": [144.9631, -37.8136] } }
+  ]
+}
+```
+
+<a href="https://procedure.tech/contact-us/?utm_source=github&utm_medium=org_profile"><img src="/profile/cta.png" alt="Building something with AI? Book a 30-minute call with the team." width="100%"></a>
+
+<p align="center">
+  <a href="mailto:hello@procedure.tech">hello@procedure.tech</a> ·
+  <a href="https://www.linkedin.com/company/procedurehq/">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@MumbaiMeetsAI">YouTube</a> ·
+  San Francisco · Mumbai · Melbourne
+</p>

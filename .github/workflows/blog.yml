@@ -1,0 +1,55 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # daily, 9:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rebuild blog cards from procedure.tech/feed.xml
+        shell: python
+        run: |
+          import html, re, urllib.request
+          UA = {"User-Agent": "Mozilla/5.0 (proceduretech README bot)"}
+          def get(url):
+              return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read().decode("utf-8", "replace")
+          feed = get("https://procedure.tech/feed.xml")
+          rows = []
+          for item in re.findall(r"<item>(.*?)</item>", feed, re.S)[:3]:
+              f = lambda tag: html.unescape((re.search(rf"<{tag}>(.*?)</{tag}>", item, re.S) or [None, ""])[1]).strip()
+              title, link, desc, cat = f("title"), f("link"), f("description"), f("category")
+              date = " ".join(f("pubDate").split()[1:4])
+              img = ""
+              try:
+                  m = re.search(r'<meta (?:property|name)="og:image" content="([^"]+)"', get(link))
+                  img = m.group(1) if m else ""
+              except Exception:
+                  pass
+              url = f"{link}?utm_source=github&utm_medium=org_profile"
+              e = html.escape
+              thumb = f'<a href="{url}"><img src="{e(img)}" width="100%" alt="{e(title)}"></a>' if img else ""
+              rows.append(
+                  f'  <tr>\n    <td width="34%">{thumb}</td>\n'
+                  f'    <td><a href="{url}"><b>{e(title)}</b></a><br><sub>{e(date)} · {e(cat)}</sub><br><br>{e(desc)}</td>\n  </tr>'
+              )
+          block = "<!-- BLOG-POST-LIST:START -->\n<table>\n" + "\n".join(rows) + "\n</table>\n\n<a href=\"https://procedure.tech/blogs/?utm_source=github&utm_medium=org_profile\">All posts →</a>\n<!-- BLOG-POST-LIST:END -->"
+          path = "profile/README.md"
+          readme = open(path, encoding="utf-8").read()
+          new = re.sub(r"<!-- BLOG-POST-LIST:START -->.*?<!-- BLOG-POST-LIST:END -->", lambda _: block, readme, flags=re.S)
+          open(path, "w", encoding="utf-8").write(new)
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No new posts"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update latest blog posts"
+          git push
